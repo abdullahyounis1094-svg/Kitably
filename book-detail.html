@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book Details | KITABLY</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-name" href="index.html"><svg class="brand-mark" viewBox="0 0 40 32" aria-hidden="true"><path d="M3 5c7-2 13 0 17 4v20c-4-4-10-6-17-4V5Zm34 0c-7-2-13 0-17 4v20c4-4 10-6 17-4V5Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M20 9v20" stroke="#D7B86A" stroke-width="2"/></svg><span>KITABLY</span></a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation">☰</button>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="books.html">All Books</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-width book-detail-page">
+    <a class="back-link" href="books.html">← Back to All Books</a>
+    <section class="book-detail-layout" data-book-detail>
+      <div class="book-detail-cover-wrap">
+        <img class="book-detail-cover" data-field="cover" src="https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg" alt="Book cover" fetchpriority="high">
+      </div>
+      <div class="book-detail-info">
+        <h1 data-field="title">Loading book details…</h1>
+        <p class="book-detail-author">by <span data-field="author"></span></p>
+        <p class="book-detail-price" data-field="price"></p>
+        <p class="book-detail-summary" data-field="summary"></p>
+        <dl class="book-facts">
+          <div><dt>Pages:</dt><dd data-field="pages"></dd></div>
+          <div><dt>Language:</dt><dd data-field="language"></dd></div>
+          <div><dt>Format:</dt><dd data-field="format"></dd></div>
+          <div><dt>Condition:</dt><dd data-field="condition"></dd></div>
+        </dl>
+        <button class="button buy-button book-detail-buy" type="button">Buy Now</button>
+      </div>
+      <section class="content-section book-description">
+        <h2>Description / About This Book</h2>
+        <div data-field="description"></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>KITABLY</strong><p>© 2026 KITABLY. All rights reserved.</p></div>
+      <div><p>Phone / WhatsApp: <a href="https://wa.me/923232644290">03232644290</a></p><p>Email: <a href="mailto:abdullahyounis1094@gmail.com">abdullahyounis1094@gmail.com</a></p></div>
+      <nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="books.html">All Books</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a></nav>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" hidden>
+    <section class="buy-modal" role="dialog" aria-modal="true" aria-labelledby="buy-modal-title">
+      <button class="modal-close" type="button" aria-label="Close popup">×</button>
+      <h2 id="buy-modal-title">Contact here to buy this book</h2>
+      <p>To place your order, please reach out to us directly via WhatsApp or Email:</p>
+      <p><a href="https://wa.me/923232644290">WhatsApp: 03232644290</a></p>
+      <p><a href="mailto:abdullahyounis1094@gmail.com">Email: abdullahyounis1094@gmail.com</a></p>
+      <button class="button button-secondary modal-close-button" type="button">Close</button>
+    </section>
+  </div>
+
+  <script type="application/json" id="book-data">
+  {
+    "alchemist": {
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "price": "Rs. 850",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg",
+      "pages": "208",
+      "language": "English",
+      "format": "Paperback",
+      "condition": "New",
+      "summary": "A young Andalusian shepherd travels in search of treasure and discovers how to listen to his own sense of purpose.",
+      "description": ["Santiago's journey from Spain toward the Egyptian pyramids takes him through unexpected encounters, setbacks and new friendships. Along the way, he learns to recognize the signs that help him follow his dream.", "A gentle, fable-like novel about courage, discovery and the meaning we give to our ambitions. Its clear storytelling makes it an inviting read for anyone who enjoys an uplifting journey."]
+    },
+    "atomic-habits": {
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "price": "Rs. 1,250",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg",
+      "pages": "320",
+      "language": "English",
+      "format": "Paperback",
+      "condition": "New",
+      "summary": "A practical guide to building helpful routines and making small changes that add up over time.",
+      "description": ["James Clear explains how habits form and how everyday cues, rewards and surroundings shape behavior. The book offers practical ways to make good routines easier to begin and bad ones harder to repeat.", "Rather than relying on sudden motivation, it focuses on steady improvement and systems that work in daily life. It is a useful read for anyone looking to make lasting changes one step at a time."]
+    },
+    "1984": {
+      "title": "1984",
+      "author": "George Orwell",
+      "price": "Rs. 720",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg",
+      "pages": "328",
+      "language": "English",
+      "format": "Paperback",
+      "condition": "New",
+      "summary": "George Orwell's landmark dystopian novel follows Winston Smith in a society where power reaches into every part of life.",
+      "description": ["In Airstrip One, Winston works for a government that rewrites the past and monitors its citizens. His private doubts and search for truth put him at odds with the world around him.", "A gripping classic about language, memory and individual freedom, 1984 remains a powerful starting point for readers interested in political fiction and twentieth-century literature."]
+    },
+    "deep-work": {
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "price": "Rs. 1,100",
+      "cover": "https://covers.openlibrary.org/b/isbn/9781455586691-L.jpg",
+      "pages": "304",
+      "language": "English",
+      "format": "Paperback",
+      "condition": "New",
+      "summary": "Cal Newport makes the case for focused, distraction-free work as a skill for producing meaningful results.",
+      "description": ["The book contrasts sustained concentration with the constant interruptions of modern working life. Newport shares examples and practical routines for protecting time to think and learn difficult things.", "Readers who want to work with greater intention will find actionable ideas for setting boundaries, reducing distractions and making focused effort part of a regular schedule."]
+    },
+    "mockingbird": {
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "price": "Rs. 950",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780061120084-L.jpg",
+      "pages": "336",
+      "language": "English",
+      "format": "Paperback",
+      "condition": "New",
+      "summary": "Scout Finch looks back on childhood in a small Alabama town as her father takes on a difficult court case.",
+      "description": ["Through Scout's observant voice, Harper Lee explores family, community and the unfairness that shapes life in Maycomb. The trial at the center of the story changes how Scout and her brother see the adults around them.", "A moving work of American literature, the novel is remembered for its warm characters and its thoughtful treatment of empathy, justice and growing up."]
+    },
+    "gatsby": {
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "price": "Rs. 780",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg",
+      "pages": "180",
+      "language": "English",
+      "format": "Paperback",
+      "condition": "New",
+      "summary": "Nick Carraway enters the glittering world of Jay Gatsby and the wealthy New Yorkers gathered around him.",
+      "description": ["Set during the Jazz Age, Fitzgerald's novel follows Gatsby's lavish parties and his longing for Daisy Buchanan. Nick's account gradually reveals the hopes and contradictions beneath the spectacle.", "A concise classic of American literature, The Great Gatsby invites readers to look beyond appearances and consider ambition, memory and the cost of chasing an idealized past."]
+    },
+    "brief-history": {
+      "title": "A Brief History of Time",
+      "author": "Stephen Hawking",
+      "price": "Rs. 1,300",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780553380163-L.jpg",
+      "pages": "256",
+      "language": "English",
+      "format": "Paperback",
+      "condition": "New",
+      "summary": "Stephen Hawking introduces big questions about the universe, from its origins to the nature of time and black holes.",
+      "description": ["With accessible explanations, Hawking explores the ideas scientists use to describe the cosmos, including the Big Bang, black holes and the search for a unified theory. The book connects complex concepts to questions people have asked for centuries.", "A landmark popular-science read for curious minds, it offers an engaging introduction to modern cosmology without requiring a background in physics."]
+    },
+    "think-rich": {
+      "title": "Think and Grow Rich",
+      "author": "Napoleon Hill",
+      "price": "Rs. 900",
+      "cover": "https://covers.openlibrary.org/b/isbn/9781585424337-L.jpg",
+      "pages": "238",
+      "language": "English",
+      "format": "Paperback",
+      "condition": "New",
+      "summary": "Napoleon Hill presents a classic personal-development philosophy centered on purpose, persistence and planning.",
+      "description": ["Drawing on stories and ideas gathered by Hill, the book discusses goal-setting, organized effort and the role of persistence in pursuing an ambition. Its chapters offer a structured framework for thinking about personal and professional goals.", "This influential title is best approached as a historical self-development classic: readers can explore its ideas, reflect on what fits their lives and make their own practical plans."]
+    },
+    "pride-prejudice": {
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "price": "Rs. 820",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg",
+      "pages": "432",
+      "language": "English",
+      "format": "Paperback",
+      "condition": "New",
+      "summary": "Elizabeth Bennet's sharp wit and first impressions shape a romance set among families in Regency England.",
+      "description": ["When the proud Mr. Darcy enters Elizabeth's circle, misunderstandings and social expectations complicate their early judgments of one another. Austen follows the Bennet family through lively conversations, changing fortunes and difficult choices.", "Beloved for its humor and memorable heroine, this English-literature classic rewards readers with a keen portrait of manners, family ties and the ways people learn to see each other more clearly."]
+    },
+    "study-skills": {
+      "title": "The Study Skills Handbook",
+      "author": "Stella Cottrell",
+      "price": "Rs. 1,450",
+      "cover": "https://covers.openlibrary.org/b/id/10417862-L.jpg",
+      "pages": "384",
+      "language": "English",
+      "format": "Paperback",
+      "condition": "New",
+      "summary": "A practical handbook for building confidence and effective approaches to learning, reading, writing and revision.",
+      "description": ["Stella Cottrell guides students through the everyday demands of study, from planning time and taking useful notes to developing arguments and preparing for assessment. Activities help readers reflect on how they learn best.", "Clear, practical and suitable for independent use, this handbook is a helpful companion for students preparing for college, university or other structured learning."]
+    },
+    "mans-search": {
+      "title": "Man's Search for Meaning",
+      "author": "Viktor E. Frankl",
+      "price": "Rs. 1,050",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780807014295-L.jpg",
+      "pages": "184",
+      "language": "English",
+      "format": "Paperback",
+      "condition": "New",
+      "summary": "Viktor Frankl reflects on survival, inner life and the human search for meaning in the face of suffering.",
+      "description": ["Frankl draws on his experience as a psychiatrist and survivor of Nazi concentration camps to consider how people respond to extreme hardship. He introduces logotherapy, an approach that places the search for meaning at the center of human motivation.", "A compact and deeply reflective book, it encourages readers to consider purpose, responsibility and the choices that remain possible even in difficult circumstances."]
+    },
+    "power-now": {
+      "title": "The Power of Now",
+      "author": "Eckhart Tolle",
+      "price": "Rs. 1,150",
+      "cover": "https://covers.openlibrary.org/b/isbn/9781577314806-L.jpg",
+      "pages": "236",
+      "language": "English",
+      "format": "Paperback",
+      "condition": "New",
+      "summary": "Eckhart Tolle offers reflections and exercises focused on attention, presence and living in the present moment.",
+      "description": ["Through short explanations and question-and-answer passages, Tolle explores how attention can become caught in regret about the past or worry about the future. He invites readers to notice their thoughts and return their awareness to the present.", "Readers interested in mindfulness and spiritual reflection may find this a useful guide for slowing down, observing familiar thought patterns and approaching ordinary moments with renewed attention."]
+    }
+  }
+  </script>
+</body>
+</html>
